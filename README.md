@@ -1,0 +1,1 @@
+# odoo_base_must_have_module
